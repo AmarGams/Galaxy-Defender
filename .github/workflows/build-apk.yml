@@ -55,7 +55,7 @@ jobs:
           path: |
             ~/.buildozer
             .buildozer
-          key: buildozer-p4a-${{ runner.os }}-py311-kivy-v1
+          key: buildozer-p4a-${{ runner.os }}-py311-kivy-api35-develop-v2
           restore-keys: |
             buildozer-p4a-${{ runner.os }}-py311-kivy-
 
@@ -74,7 +74,7 @@ jobs:
         if: success()
         uses: actions/upload-artifact@v4
         with:
-          name: Galaxy-Defender-APK
+          name: Galaxy-Defender-APK-v1.4
           path: bin/*.apk
           if-no-files-found: error
           retention-days: 14
