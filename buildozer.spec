@@ -12,8 +12,8 @@ presplash.filename = icon_launcher.png
 source.exclude_dirs = tests, bin, .github, .git, .buildozer
 source.exclude_patterns = Galaxy-Defender-Pydroid3.zip,*.yml,*.yaml,*.md,*.zip,*.ipynb
 
-version = 1.1
-android.numeric_version = 2
+version = 1.4
+android.numeric_version = 4
 
 requirements = python3,kivy
 
@@ -22,12 +22,13 @@ fullscreen = 1
 
 android.permissions = INTERNET,VIBRATE
 
-android.api = 33
+android.api = 35
 android.minapi = 24
 android.accept_sdk_license = True
 android.archs = arm64-v8a
+android.extra_manifest_application_arguments = android:hardwareAccelerated="false"
 
-p4a.branch = v2024.01.21
+p4a.branch = develop
 p4a.bootstrap = sdl2
 
 [buildozer]
